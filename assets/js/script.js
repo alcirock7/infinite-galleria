@@ -79,9 +79,9 @@ function goToCheckout(event, artId) {
             'exclusive': 'https://infinite-galleria.lemonsqueezy.com/checkout/buy/3506b9fe-6496-452a-862b-6b368695e4ac?discount=0'
         },
         'art9': {
-            'standard': 'https://siten.lemonsqueezy.com/checkout/buy/link25',
-            'extended': 'https://siten.lemonsqueezy.com/checkout/buy/link26',
-            'exclusive': 'https://siten.lemonsqueezy.com/checkout/buy/link27'
+            'standard': 'https://infinite-galleria.lemonsqueezy.com/checkout/buy/038e290a-0632-401d-89f7-d10a228eec1f?discount=0',
+            'extended': 'https://infinite-galleria.lemonsqueezy.com/checkout/buy/038e290a-0632-401d-89f7-d10a228eec1f?discount=0',
+            'exclusive': 'https://infinite-galleria.lemonsqueezy.com/checkout/buy/038e290a-0632-401d-89f7-d10a228eec1f?discount=0'
         },
         'art10': {
             'standard': 'https://siten.lemonsqueezy.com/checkout/buy/link28',
