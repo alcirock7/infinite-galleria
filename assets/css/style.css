@@ -747,3 +747,16 @@ body.is-menu-visible {
     width: 80% !important;         /* Ekranın %80'ini kaplasın */
     margin: 0 auto !important;     /* Ortala */
 }
+#modal-info-content form::after,
+#sidebar-content form::after {
+    content: "You will be redirected to our secure payment infrastructure.";
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.72rem;
+    color: #555555;
+    text-align: center;
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+}
